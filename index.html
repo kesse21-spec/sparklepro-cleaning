@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SparklePro | Professional Cleaning Services</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #173b32;
+    background: #fff;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: white;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #087e66;
+}
+
+nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #173b32;
+    font-weight: bold;
+}
+
+.hero {
+    min-height: 520px;
+    padding: 110px 8%;
+    display: flex;
+    align-items: center;
+background: linear-gradient(rgba(7, 45, 37, 0.60), rgba(7, 45, 37, 0.60)), url('cleaning.jpg') center/cover no-repeat;
+
+
+    	
+}
+
+.hero-content {color: white;
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: 58px;
+    line-height: 1.12;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    font-size: 19px;
+    color: white;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.button {
+    display: inline-block;
+    padding: 16px 30px;
+    background: #087e66;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.button:hover {
+    background: #065c4b;
+}
+
+.trust {
+    padding: 25px 8%;
+    text-align: center;
+    background: #087e66;
+    color: white;
+    font-weight: bold;
+}
+
+.services {
+    padding: 85px 8%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    color: #65766e;
+    margin-bottom: 45px;
+}
+
+.cards {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    flex: 1;
+    min-width: 230px;
+    max-width: 340px;
+    padding: 40px 25px;
+    background: #f2f8f5;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.card span {
+    font-size: 38px;
+}
+
+.card h3 {
+    margin: 18px 0 12px;
+    color: #087e66;
+}
+
+.card p {
+    color: #64746c;
+    line-height: 1.7;
+}
+
+.about {
+    background: #f2f8f5;
+    padding: 85px 10%;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+    color: #536b62;
+}
+
+.reviews {
+    padding: 85px 8%;
+    text-align: center;
+}
+
+.review-box {
+    background: #f2f8f5;
+    max-width: 650px;
+    margin: 35px auto 0;
+    padding: 35px;
+    border-radius: 12px;
+}
+
+.contact {
+    padding: 85px 8%;
+    background: #e4f6ee;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.contact p {
+    margin-bottom: 25px;
+    color: #536b62;
+}
+
+footer {
+    padding: 35px;
+    background: #173b32;
+    color: white;
+    text-align: center;
+}
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    .hero {
+        padding: 80px 7%;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .section-title {
+        font-size: 30px;
+    }
+}
+.contact form {
+    max-width: 600px;
+    margin: 30px auto;
+    text-align: left;
+}
+
+.contact label {
+    display: block;
+    margin: 16px 0 8px;
+    font-weight: 600;
+}
+
+.contact input,
+.contact select,
+.contact textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.contact textarea {
+    min-height: 120px;
+}
+
+.contact form button {
+    width: 100%;
+    margin-top: 20px;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">✨ SparklePro</div>
+
+    <nav>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Come Home to a Beautifully Clean Space.</h1>
+
+        <p>
+            Enjoy a spotless home and a fresh workspace.
+            Let our professional cleaning team take care
+            of the mess while you enjoy what matters most.
+        </p>
+
+        <a href="#contact" class="button">Get a Free Quote →</a>
+    </div>
+</section>
+
+<div class="trust">
+    A FRESHER SPACE. A BETTER EVERYDAY.
+</div>
+
+<section class="services" id="services">
+
+    <h2 class="section-title">Our Cleaning Services</h2>
+
+    <p class="subtitle">
+        Cleaning solutions designed around your needs.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <span>🏡</span>
+            <h3>Residential Cleaning</h3>
+            <p>
+                Keep your home fresh, comfortable and
+                spotless with professional home cleaning.
+            </p>
+        </div>
+
+        <div class="card">
+            <span>🏢</span>
+            <h3>Commercial Cleaning</h3>
+            <p>
+                Create a clean and welcoming environment
+                for your employees and customers.
+            </p>
+        </div>
+
+        <div class="card">
+            <span>✨</span>
+            <h3>Deep Cleaning</h3>
+            <p>
+                Give every corner extra attention with
+                a detailed and thorough cleaning service.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="about" id="about">
+
+    <h2>More Than Just Cleaning</h2>
+
+    <p>
+        At SparklePro, our goal is to make everyday life
+        easier through dependable cleaning services.
+        We believe every space deserves to feel fresh,
+        comfortable and welcoming.
+    </p>
+
+</section>
+
+<section class="reviews">
+
+    <h2 class="section-title">The SparklePro Experience</h2>
+
+    <p class="subtitle">
+        A clean space makes all the difference.
+    </p>
+
+    <div class="review-box">
+        <h3>Professional Cleaning. Peace of Mind.</h3>
+        <p>
+            Imagine spending less time worrying about
+            cleaning and more time enjoying your space.
+        </p>
+        <br>
+        <strong>— The SparklePro Promise</strong>
+    </div>
+
+</section>
+
+<section class="contact" id="contact">
+<h2>Get Your Free Cleaning Quote</h2>
+
+<p>Tell us a little about your cleaning needs.</p>
+<form action="https://formsubmit.co/kesse2149@gmail.com" method="POST">
+
+<input type="hidden" name="_subject" value="New Cleaning Enquiry">
+
+<label>Full Name</label>
+<input type="text" name="name" placeholder="Your full name" required>
+
+<br><br>
+
+<label>Email Address</label>
+<input type="email" name="email" placeholder="Your email" required>
+
+<br><br>
+
+<label>Phone Number</label>
+<input type="tel" name="phone" placeholder="Your phone number" required>
+
+<br><br>
+
+<label>Cleaning Service</label>
+<select name="service" required>
+<option value="">Choose a service</option>
+<option>Residential Cleaning</option>
+<option>Commercial Cleaning</option>
+<option>Deep Cleaning</option>
+<option>Move-in / Move-out Cleaning</option>
+</select>
+
+<br><br>
+
+<label>Additional Details</label>
+<textarea name="message" placeholder="Tell us about your property"></textarea>
+
+<br><br>
+
+<button type="submit" class="button">Request My Free Quote →</button>
+
+</form>
+
+
+    
+</section>
+
+<footer>
+    <h3>✨ SparklePro Cleaning Co.</h3>
+    <br>
+    <p>Professional Cleaning Services | Demo Website</p>
+    <br>
+    <p>© 2026 SparklePro. All rights reserved.</p>
+</footer>
+</body>
+</html>
